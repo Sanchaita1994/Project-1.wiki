@@ -9,7 +9,13 @@
 
 ## Overview
 
-A calculator app is a software tool that can perform several arithmetic functions - addition, subtraction, division, and multiplication. This user guide explains its purpose and how you can use it to calculate the money you have to pay to order one cup of tea@ 1$ and a sandwich for 2$. 
+A calculator app is a software tool that can perform several arithmetic functions -
+* Addition
+* Subtraction
+* Division
+* And Multiplication.
+
+This user guide explains its purpose and how you can use it to calculate the money you have to pay to order one cup of tea@ 1$ and a sandwich for 2$. 
 
 ## What is a Calculator App Used for?
 
