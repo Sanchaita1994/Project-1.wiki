@@ -3,8 +3,8 @@
 ## Table of Content
 
 1. [Overview](#Overview)
-2. [What is a Calculator App Used for?](#What-is-a-Calculator-App-Used-for?)
-3. [How to Use a Calculator App to Calculate the Total Money to be Paid for 1$ Cup of Tea and 2$ Sandwich?](#How-to-Use-a-Calculator-App-to-Calculate-the-Total-Money-to-be-Paid-for-1$-Cup-of-Tea-and-2$-Sandwich?)
+2. [What is a Calculator App Used for?](#What-is-a-Calculator-App-Used-for)
+3. [How to Use a Calculator App to Calculate the Total Money to be Paid for 1$ Cup of Tea and 2$ Sandwich?](#How-to-Use-a-Calculator-App-to-Calculate-the-Total-Money-to-be-Paid-for-1$-Cup-of-Tea-and-2$-Sandwich)
 4. [Conclusion](#Conclusion)
 
 ## Overview
