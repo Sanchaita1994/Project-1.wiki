@@ -28,15 +28,13 @@ Step 1: Open the Calculator App
 
 Step 2: Enter the price of tea (1) using the numeric keypad
 
-Step 3: To add the price of sandwich, click the "Addition (+)" button
+Step 3: To add the price of sandwich, click the + button
  
 Step 4: Enter the price of sandwich (2) using the numeric keypad
 
-Step 5: To calculate the total cost, click the equals to '=' button
+Step 5: To calculate the total cost, click the = button
 
-Step 6: View the result. 
-
-The total cost which is $3 will be displayed on the screen. 
+Step 6: You can see the total cost which is $3 is displayed on the screen. 
 
 ## Conclusion
 
